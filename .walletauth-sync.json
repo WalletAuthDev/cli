@@ -1,0 +1,139 @@
+{
+  "version": 1,
+  "repository": "WalletAuthDev/cli",
+  "upstream": "8155598a8df0b370b670c93608825b2783208cce",
+  "files": {
+    "cli/agent-auth.ts": {
+      "sha256": "b2f77347e7a37a310f436107a8c9a64b8a1e0a7c8cff14ca4309fed4d6493a14",
+      "mode": "100644"
+    },
+    "cli/agent-command.ts": {
+      "sha256": "8386dc01f36d8277676ce746aced40fa8b67661692b3164e3cde85b15d36b714",
+      "mode": "100644"
+    },
+    "cli/agent-discovery.ts": {
+      "sha256": "db4bdd0de2c6e84d6d7d1adfa84fab1c41d2e44bb77f2d93185d8bb0e138cb42",
+      "mode": "100644"
+    },
+    "cli/agent-distribution.ts": {
+      "sha256": "28ada4c6c5eb55648f1e2968a8645b5261f4089b718e99563781c94a3533dd62",
+      "mode": "100644"
+    },
+    "cli/applications.ts": {
+      "sha256": "f7a285e3fc23060746f721da65a21a2470961b830da24d44a168e741cc3d7f30",
+      "mode": "100644"
+    },
+    "cli/auth.ts": {
+      "sha256": "3a36c67ed78ad2e0f28a202cac7ca20d3db242aa13270c11706201c6ee0a02f5",
+      "mode": "100644"
+    },
+    "cli/device.ts": {
+      "sha256": "20ad66e7684f4801c6c382e6089686d420d66894f2c55294a3fb2d627ee89754",
+      "mode": "100644"
+    },
+    "cli/identity.ts": {
+      "sha256": "d7759c2a76597bdb86fbae0668080a1befb4d7ef5c35210c53b0ba44c7f4d8d4",
+      "mode": "100644"
+    },
+    "cli/index.ts": {
+      "sha256": "df7b75b62d3225c52027d07fe976e3568efd7318b3333959cf134064f5105372",
+      "mode": "100644"
+    },
+    "cli/machine.ts": {
+      "sha256": "ad5d983e78df2e04e184654f37c9da7237955c3881a6f66583bcb519fe6b8ad0",
+      "mode": "100644"
+    },
+    "distribution/cli/LICENSE": {
+      "sha256": "fdff9a27cc840d7e9f896cddc3a93d6c1d7a9f231ce8205ff9eb80b7b8a26e59",
+      "mode": "100644"
+    },
+    "distribution/cli/compatibility.json": {
+      "sha256": "7937c69148c53340f60cc0d6062cbe294e7697ad1d2a742ec45a03860efcabf1",
+      "mode": "100644"
+    },
+    "distribution/cli/package-lock.json": {
+      "sha256": "e4b40b9ceedc11773ff195b6efe2ee24d0ee323c575e57b8e0850e878223a0ec",
+      "mode": "100644"
+    },
+    "distribution/cli/package.json": {
+      "sha256": "73c44fded9be9f637074a6c984575b26916e49f1b087d27843b3c15bb7cac3c4",
+      "mode": "100644"
+    },
+    "distribution/cli/scripts/build-bundle.mjs": {
+      "sha256": "75b240cb904e7b1ae79619a2a0aa787ccb8a0a703fc5d034574dd2b712af466f",
+      "mode": "100644"
+    },
+    "distribution/cli/scripts/pack.mjs": {
+      "sha256": "e8fe910b02bb9e105f18c79bc5650c1e4984719e43c71d0cf21b63cc1f762098",
+      "mode": "100644"
+    },
+    "distribution/cli/scripts/promote-skill.mjs": {
+      "sha256": "c8400acfc8a48418fe761d780c9b096191eb69dc536e7a16245a685567abade9",
+      "mode": "100644"
+    },
+    "distribution/cli/scripts/reconcile-release.mjs": {
+      "sha256": "b7570296a89851ed42ef18baefa5e2f86c22d0a604d71e0880bc6cf1e82e2ff6",
+      "mode": "100644"
+    },
+    "distribution/cli/scripts/release-audit.mjs": {
+      "sha256": "7876304dfc373b6205c1eb31f9e892b3c26e376c4e0cd37f61bd7941b1855043",
+      "mode": "100644"
+    },
+    "distribution/cli/scripts/standalone-candidate.mjs": {
+      "sha256": "f9bcdc3ed0b3301b1216bd43456011d0d4366a1254178789d55f0c932ed67530",
+      "mode": "100644"
+    },
+    "distribution/cli/scripts/verify.mjs": {
+      "sha256": "b7c966f3bde8df21c8aab3e30d1fd19aa5434e7a2dda0df7f00e46addb6f08a4",
+      "mode": "100644"
+    },
+    "distribution/cli/src/install-skill.mjs": {
+      "sha256": "28d0c36788032a8baf8befa2ffe9d6d5db00901290566d14dfd436028be75b0f",
+      "mode": "100644"
+    },
+    "distribution/cli/src/local-tarball.mjs": {
+      "sha256": "0938c0d019e7422dc0e9c3ebbb0a07a276d266005ec1057b0ab6b15f6d4250c0",
+      "mode": "100644"
+    },
+    "distribution/cli/src/walletauth.mjs": {
+      "sha256": "c029f52ac6082be3cbd07ea6c5c49a875f9987bb49b6ad2b65772c0c162a71ad",
+      "mode": "100755"
+    },
+    "distribution/cli/tests/distribution.test.mjs": {
+      "sha256": "69c2475e4b4924a38c295ce80effbb8fae7de6491d731e3e2706ec4d84969c3b",
+      "mode": "100644"
+    },
+    "docs/AGENT_CLI_LICENSE.md": {
+      "sha256": "fdff9a27cc840d7e9f896cddc3a93d6c1d7a9f231ce8205ff9eb80b7b8a26e59",
+      "mode": "100644"
+    },
+    "package-lock.json": {
+      "sha256": "952693928dd8c9a5e8501bde41d4ded1dbb988e6ffe65ecaa01742f0ecd24f4e",
+      "mode": "100644"
+    },
+    "package.json": {
+      "sha256": "2bc5564add4b13163bc7cce4ead9650cb602bada3fc1222665bbfad838032986",
+      "mode": "100644"
+    },
+    "scripts/check-lockfile.mjs": {
+      "sha256": "eeb674341eb96965d96180e71f207a8fe9712c82f572a0e3e033fa65279b3f04",
+      "mode": "100644"
+    },
+    "skills/walletauth/LICENSE": {
+      "sha256": "fdff9a27cc840d7e9f896cddc3a93d6c1d7a9f231ce8205ff9eb80b7b8a26e59",
+      "mode": "100644"
+    },
+    "skills/walletauth/SKILL.md": {
+      "sha256": "a9ff4c8022b7985ff48b1ee0fc36538f492f1c5b02a41c1bc809cce843ecc3a0",
+      "mode": "100644"
+    },
+    "skills/walletauth/references/workflow.md": {
+      "sha256": "796dd5c2f1a3afab1b9ce1d825ea04409120cac356092acec9569472dfd6d9ef",
+      "mode": "100644"
+    },
+    "tsconfig.json": {
+      "sha256": "7c8b311debc8329265a6f80de65be9bf3858570af73c81be840545ca18e17608",
+      "mode": "100644"
+    }
+  }
+}
