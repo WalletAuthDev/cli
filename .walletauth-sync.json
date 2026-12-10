@@ -1,7 +1,7 @@
 {
   "version": 1,
   "repository": "WalletAuthDev/cli",
-  "upstream": "d145c95ad66a459737f67e4004d69d092f58fde9",
+  "upstream": "bb99d061938725874dea8cf9dc25edc33855baed",
   "files": {
     "cli/agent-auth.ts": {
       "sha256": "b2f77347e7a37a310f436107a8c9a64b8a1e0a7c8cff14ca4309fed4d6493a14",
@@ -72,7 +72,7 @@
       "mode": "100644"
     },
     "distribution/cli/scripts/reconcile-release.mjs": {
-      "sha256": "b7570296a89851ed42ef18baefa5e2f86c22d0a604d71e0880bc6cf1e82e2ff6",
+      "sha256": "26feb127ebeb741df5e4f6df381d50fc1b2304356863f586d4a8b0fb02937feb",
       "mode": "100644"
     },
     "distribution/cli/scripts/release-audit.mjs": {
