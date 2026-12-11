@@ -1,8 +1,16 @@
 {
   "version": 1,
   "repository": "WalletAuthDev/cli",
-  "upstream": "5280944730bc71bd9c4792f06f091b8bfa2c2300",
+  "upstream": "f6ac2912b794a6fad3338286b69b2c7873828e7d",
   "files": {
+    ".github/workflows/publish-coordinated.yml": {
+      "sha256": "4208b0a36bd88e2c1d9edd67cf701d1c5fabff105f55a110f745ba1d1980d88d",
+      "mode": "100644"
+    },
+    ".github/workflows/reconcile-release.yml": {
+      "sha256": "eac98850b5fdd1e3f8c12d9342ea2c188f2f14d7ebf20203d42ca866b02bc6b3",
+      "mode": "100644"
+    },
     "cli/agent-auth.ts": {
       "sha256": "b2f77347e7a37a310f436107a8c9a64b8a1e0a7c8cff14ca4309fed4d6493a14",
       "mode": "100644"
@@ -98,6 +106,10 @@
     "distribution/cli/src/walletauth.mjs": {
       "sha256": "c029f52ac6082be3cbd07ea6c5c49a875f9987bb49b6ad2b65772c0c162a71ad",
       "mode": "100755"
+    },
+    "distribution/cli/staging-recovery.json": {
+      "sha256": "99b94e5835b0e89ad3f88ad18cc9ac3f1e5b04f81f98066c67790a75ce1eb7a3",
+      "mode": "100644"
     },
     "distribution/cli/tests/distribution.test.mjs": {
       "sha256": "69c2475e4b4924a38c295ce80effbb8fae7de6491d731e3e2706ec4d84969c3b",
