@@ -1,14 +1,14 @@
 {
   "version": 1,
   "repository": "WalletAuthDev/cli",
-  "upstream": "1d7c7a42488f9ce097e9a4ade888315b4a72d37c",
+  "upstream": "d59205026bb2ee8da04d6199de34a2146fd561a8",
   "files": {
     ".github/workflows/publish-coordinated.yml": {
       "sha256": "4208b0a36bd88e2c1d9edd67cf701d1c5fabff105f55a110f745ba1d1980d88d",
       "mode": "100644"
     },
     ".github/workflows/reconcile-release.yml": {
-      "sha256": "67aae26dbfb3021830f2bbee3e4f72580d427ad6264356b12729bce2e4b5ec12",
+      "sha256": "9459f739142c3bd63df90f5e3c6876f863b8483bcd6fc352da0488d418db50b9",
       "mode": "100644"
     },
     "cli/agent-auth.ts": {
