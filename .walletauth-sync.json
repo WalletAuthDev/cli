@@ -1,14 +1,14 @@
 {
   "version": 1,
   "repository": "WalletAuthDev/cli",
-  "upstream": "03b581370549bf05bf34199a9a3f0efa107c92b4",
+  "upstream": "4bf0c5c7d8fa2b2a4d7bebf4403c45bcebd2f902",
   "files": {
     ".github/workflows/publish-coordinated.yml": {
       "sha256": "4208b0a36bd88e2c1d9edd67cf701d1c5fabff105f55a110f745ba1d1980d88d",
       "mode": "100644"
     },
     ".github/workflows/reconcile-release.yml": {
-      "sha256": "9459f739142c3bd63df90f5e3c6876f863b8483bcd6fc352da0488d418db50b9",
+      "sha256": "078b26be0e52c31b316556e202b5a2f3e763043e86b79da32cdd36862cb37463",
       "mode": "100644"
     },
     "cli/agent-auth.ts": {
@@ -56,15 +56,15 @@
       "mode": "100644"
     },
     "distribution/cli/compatibility.json": {
-      "sha256": "37b536615c8e64319e7daeee6db56e4ea0d542f0069dd2f8ff16b05948c87c2a",
+      "sha256": "ab816c3cbacdc846b982993a1fab54ab92518d551c7c14b37fb7b25b2a2a419b",
       "mode": "100644"
     },
     "distribution/cli/package-lock.json": {
-      "sha256": "bc372b9758d7d8768809c91dba56a92248d63b7b30d8c3f46d47b30bddbf0f01",
+      "sha256": "2c6a474e1270b5acfca3dd5154ce6c01ccd9e6f515e07e17f9be2d5608d156df",
       "mode": "100644"
     },
     "distribution/cli/package.json": {
-      "sha256": "22a54bf4bcca5e7cc910ec762edbe339caee61b0c74a753b17838748db5f0142",
+      "sha256": "3523d3477487480933a170af55a5f2e7abc751fc9f33a93fe7b976d4bd291660",
       "mode": "100644"
     },
     "distribution/cli/scripts/build-bundle.mjs": {
@@ -80,7 +80,7 @@
       "mode": "100644"
     },
     "distribution/cli/scripts/reconcile-release.mjs": {
-      "sha256": "17d17cb2cd864800f2829e487fcf59010113ea32c11ace79dfe45da2b43fd363",
+      "sha256": "39e290419c4bf6d0471ae0fa07503493a625908d92f7dc1b382c30b0385a0371",
       "mode": "100644"
     },
     "distribution/cli/scripts/release-audit.mjs": {
@@ -136,7 +136,7 @@
       "mode": "100644"
     },
     "skills/walletauth/SKILL.md": {
-      "sha256": "eb44a304ca006ed5db3ef4b110d7a60643f1c03d874876d04fd0c45d31d81a91",
+      "sha256": "1d6c1e6664b4c17cba3cc8023ad164ffff4ca2db77e07149b10f14d03b3cf9b0",
       "mode": "100644"
     },
     "skills/walletauth/references/workflow.md": {
