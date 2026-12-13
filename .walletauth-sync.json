@@ -1,7 +1,7 @@
 {
   "version": 1,
   "repository": "WalletAuthDev/cli",
-  "upstream": "4bf0c5c7d8fa2b2a4d7bebf4403c45bcebd2f902",
+  "upstream": "049f0eb79e050a22109a7b120e0062ed5a0fb3a4",
   "files": {
     ".github/workflows/publish-coordinated.yml": {
       "sha256": "4208b0a36bd88e2c1d9edd67cf701d1c5fabff105f55a110f745ba1d1980d88d",
@@ -56,15 +56,15 @@
       "mode": "100644"
     },
     "distribution/cli/compatibility.json": {
-      "sha256": "ab816c3cbacdc846b982993a1fab54ab92518d551c7c14b37fb7b25b2a2a419b",
+      "sha256": "73a76522d5803ee840c82dfcd5336b21ea14e95b76c5789ffa9de20fad525bd7",
       "mode": "100644"
     },
     "distribution/cli/package-lock.json": {
-      "sha256": "2c6a474e1270b5acfca3dd5154ce6c01ccd9e6f515e07e17f9be2d5608d156df",
+      "sha256": "e5db2ce0164cd6364a190dc64e598386ae708b4e1ae024d4f6dd7523a07b3323",
       "mode": "100644"
     },
     "distribution/cli/package.json": {
-      "sha256": "3523d3477487480933a170af55a5f2e7abc751fc9f33a93fe7b976d4bd291660",
+      "sha256": "8682afbc4e6f8fdaf8269a56b88a03931885edfc2c2dad87aedf352ad2cca73a",
       "mode": "100644"
     },
     "distribution/cli/scripts/build-bundle.mjs": {
@@ -136,7 +136,7 @@
       "mode": "100644"
     },
     "skills/walletauth/SKILL.md": {
-      "sha256": "1d6c1e6664b4c17cba3cc8023ad164ffff4ca2db77e07149b10f14d03b3cf9b0",
+      "sha256": "3ad5c32df438409b1b5d34c97164fc1d683983726c4477aaf679972692cf8385",
       "mode": "100644"
     },
     "skills/walletauth/references/workflow.md": {
